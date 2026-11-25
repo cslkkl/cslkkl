@@ -124,7 +124,7 @@ Eight artists' complete studio discographies — 1,104 tracks — read year by y
 
 ## Also around
 
-- **code-requiem** — a deterministic 0–100 health score for any public Git repo, then the handover document writes itself. [project](https://github.com/cslkkl/code-requiem)
+- **code-requiem** — a deterministic 0–100 health score for any public Git repo, then the handover document writes itself. Running on my own server: [try it](http://110.41.59.97/requiem/) · [project](https://github.com/cslkkl/code-requiem)
 - **mv-code** — an agent skill that turns a song title into a code-drawn music video. [project](https://github.com/cslkkl/mv-code)
 - **us-funding-lead-research** — SEC Form D filings → the companies that just raised *and* still need implementation work. [project](https://github.com/cslkkl/us-funding-lead-research)
 - **cpa-Buddykey** — one quota pool across accounts, handed out as named, revocable API keys. [project](https://github.com/cslkkl/cpa-Buddykey)

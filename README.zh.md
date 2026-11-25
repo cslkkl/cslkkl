@@ -124,7 +124,7 @@
 
 ## 顺带做过的
 
-- **code-requiem** —— 任意公开 Git 仓库算出确定性的 0–100 健康分，再让 AI 写成一份交接文档。 [项目](https://github.com/cslkkl/code-requiem)
+- **code-requiem** —— 任意公开 Git 仓库算出确定性的 0–100 健康分，再让 AI 写成一份交接文档。跑在自己的服务器上：[直接试用](http://110.41.59.97/requiem/) · [项目](https://github.com/cslkkl/code-requiem)
 - **mv-code** —— 一个 agent 技能：给个歌名，画出一支代码 MV。 [项目](https://github.com/cslkkl/mv-code)
 - **us-funding-lead-research** —— 从 SEC Form D 里挑出「刚融到钱、又确实要用外部产能」的公司。 [项目](https://github.com/cslkkl/us-funding-lead-research)
 - **cpa-Buddykey** —— 把多个账号的额度并成一个池子，再切成具名、可撤销的 API Key。 [项目](https://github.com/cslkkl/cpa-Buddykey)

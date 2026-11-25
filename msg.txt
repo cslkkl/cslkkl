@@ -1,0 +1,6 @@
+docs: link the code-requiem demo that now actually runs
+
+It had a Live Demo badge pointing at a Streamlit Cloud app that has since
+gone 404, and the profile only linked the repo. The app is now deployed on
+my own server, so the line carries a working 试用 link ahead of the project
+link, in both languages.
