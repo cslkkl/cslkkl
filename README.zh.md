@@ -7,7 +7,7 @@
 
 [English](README.md) · 中文 · [Website](https://toolboxonline.online)
 
-## 三款游戏，都不用装。
+## 两款游戏，都不用装。
 
 `sirocco-rally`
 
@@ -30,30 +30,6 @@
 两个三星堆纵目祭司，一人一把刀，守一个祭祀坑。单文件 HTML，两个人同用一个键盘，断网也能打。
 
 [查看项目](https://github.com/cslkkl/double-blade-zongmu)
-
-`azimut-flight`
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/azimut-flight-mobile.jpg">
-  <img src="assets/azimut-flight.jpg" alt="AZIMUT 飞行画面：滑翔机飞越沙丘与遗迹，右侧是一张手绘感的风境笔记" width="100%">
-</picture>
-
-开一架滑翔机穿过沙丘、遗迹与漂浮群岛。自由探索，或者走一遍复航校准；地图本身就是一串可以自己重敲的种子。
-
-[去飞一圈](https://zlzayn.site/azimut)
-
-## 拆开看。
-
-`starship-anatomy`
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/starship-anatomy-mobile.jpg">
-  <img src="assets/starship-anatomy.jpg" alt="ARGUS-IX 的剖析状态：十三个部件沿各自的轴向分离，每个部件都带引线与标签" width="100%">
-</picture>
-
-十三个部件沿各自的方向飞出去，镜头自动拉远把标签留在画面里，点任意一件弹出它的材质与推力。没有任何模型文件——每一块装甲都是加载时按圆角截面放样算出来的。
-
-[查看项目](https://github.com/cslkkl/starship-anatomy)
 
 ## 问题在哪？就在这里。
 

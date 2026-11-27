@@ -7,7 +7,7 @@
 
 English · [中文](README.zh.md) · [Website](https://toolboxonline.online)
 
-## Three games, no installer.
+## Two games, no installer.
 
 `sirocco-rally`
 
@@ -30,30 +30,6 @@ A Moebius desert rally that runs in the tab. Four modes, five opponents with dif
 Two Sanxingdui bronze priests, two swords, one pit. Single HTML file, two players on one keyboard, runs offline.
 
 [View project](https://github.com/cslkkl/double-blade-zongmu)
-
-`azimut-flight`
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/azimut-flight-mobile.jpg">
-  <img src="assets/azimut-flight.jpg" alt="AZIMUT's flight screen: a glider over dunes and ruins, with a drawn flight-notes panel on the right" width="100%">
-</picture>
-
-A glider over dunes, ruins and floating islands. Free exploration or a route to re-calibrate, and the map is a seed you can retype.
-
-[Fly it](https://zlzayn.site/azimut)
-
-## Take it apart.
-
-`starship-anatomy`
-
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/starship-anatomy-mobile.jpg">
-  <img src="assets/starship-anatomy.jpg" alt="ARGUS-IX in exploded view: thirteen parts pulled apart along their own axes, each with a leader line and a label" width="100%">
-</picture>
-
-Thirteen parts fly off along their own axes, the camera pulls back to keep labels inside the frame, and clicking a part gives you its material and thrust. There is no model file — every hull plate is a lofted rounded rectangle computed at load.
-
-[View project](https://github.com/cslkkl/starship-anatomy)
 
 ## The problem? Right here.
 
